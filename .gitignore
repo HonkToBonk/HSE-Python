@@ -180,3 +180,5 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 DZ*/*.bat
+FINAL-DZ/release.zip
+FINAL-DZ/MY_API_KEY.txt
